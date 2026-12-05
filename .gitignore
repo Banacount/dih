@@ -8,3 +8,9 @@ build
 .kotlin
 *.vim
 bin/
+
+# IDE / Eclipse / VS Code Java
+.classpath
+.project
+.settings/
+.factorypath
